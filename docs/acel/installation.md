@@ -28,7 +28,7 @@ Before getting started, insert the latest version of this product by downloading
 ---
 
 === 1. Insert your file.
-This product doesn't use Axon licensing, meaning you can directly insert the product from the above link.
+This product doesn't use Axon licensing, meaning you can download the product from the above link.
 ===
 
 === 2. Placement & Positioning.
