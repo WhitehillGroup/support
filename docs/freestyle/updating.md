@@ -8,6 +8,9 @@ authors:
     - name: everywhxn
       link: https://github.com/everywhxn
       avatar: https://avatars.githubusercontent.com/u/219159259
+    - name: s3ntrical
+      link: https://github.com/s3ntrical
+      avatar: https://avatars.githubusercontent.com/u/219159259
 categories:
   - JSM
   - Freestyle
