@@ -8,9 +8,6 @@ authors:
     - name: everywhxn
       link: https://github.com/everywhxn
       avatar: https://avatars.githubusercontent.com/u/219159259
-    - name: s3ntrical
-      link: https://github.com/s3ntrical
-      avatar: https://avatars.githubusercontent.com/u/219159259
 categories:
   - JSM
   - Freestyle
@@ -55,5 +52,5 @@ In case any errors occur, check the release notes in [**#product-updates**](http
 ---
 
 !!!success Updating Complete!
-Your Freestyle Drink Machine's have been updated. Doesn't work? Visit our [FAQ Page](/faq.md) for help, or contact Whitehill Support via our [Discord server](https://discord.whitehill.group/) for further assistance.
+Your Freestyle Drink Machines have been updated. Doesn't work? Visit our [FAQ Page](/faq.md) for help, or contact Whitehill Support via our [Discord server](https://discord.whitehill.group/) for further assistance.
 !!!
