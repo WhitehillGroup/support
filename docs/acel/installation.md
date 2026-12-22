@@ -19,13 +19,16 @@ categories:
 !!!danger Important Notice
 This product has been discontinued and is no longer supported. The information provided may be incomplete or outdated. Please refrain from contacting support regarding this product, as dedicated assistance is no longer available.
 !!!
+!!!info
+This product is **open-source.**
+!!!
 !!!
 Before getting started, insert the latest version of this product by downloading the product [here](https://discord.com/channels/616745092279173151/1064907536358178906). You need to be in the Whitehill Group discord server to access this.
 !!!
 ---
 
 === 1. Insert your file.
-This product doesn't use Axon licensing, meaning it can be inserted via [Toolbox](https://create.roblox.com/store/asset/5204715376/Acel-AOV-System) directly in Studio.
+This product doesn't use Axon licensing, meaning you can download the product from the above link.
 ===
 
 === 2. Placement & Positioning.
